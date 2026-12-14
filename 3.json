@@ -1,0 +1,9 @@
+{
+  "name": "Footprints - اترك بصمة",
+  "short_name": "Footprints",
+  "start_url": "./footprint-app.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
